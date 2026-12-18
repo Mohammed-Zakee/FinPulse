@@ -1,0 +1,90 @@
+{
+  "dataset": "Financial PhraseBank v1.0, Sentences_50Agree (Malo et al., 2014)",
+  "n_train": 3870,
+  "n_test": 968,
+  "class_counts": {
+    "negative": 604,
+    "neutral": 2872,
+    "positive": 1362
+  },
+  "best_params": {
+    "clf__C": 3,
+    "tfidf__max_features": 5000,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cv_macro_f1": 0.7299,
+  "test": {
+    "majority_baseline": {
+      "accuracy": 0.594,
+      "macro_f1": 0.2484
+    },
+    "complement_naive_bayes": {
+      "accuracy": 0.7345,
+      "macro_f1": 0.6659
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.7459,
+      "macro_f1": 0.7103
+    }
+  },
+  "per_class": {
+    "negative": {
+      "precision": 0.6538461538461539,
+      "recall": 0.7024793388429752,
+      "f1-score": 0.6772908366533864,
+      "support": 121.0
+    },
+    "neutral": {
+      "precision": 0.8108581436077058,
+      "recall": 0.8052173913043478,
+      "f1-score": 0.8080279232111692,
+      "support": 575.0
+    },
+    "positive": {
+      "precision": 0.651685393258427,
+      "recall": 0.6397058823529411,
+      "f1-score": 0.6456400742115028,
+      "support": 272.0
+    },
+    "accuracy": 0.7458677685950413,
+    "macro avg": {
+      "precision": 0.7054632302374287,
+      "recall": 0.7158008708334215,
+      "f1-score": 0.7103196113586862,
+      "support": 968.0
+    },
+    "weighted avg": {
+      "precision": 0.7465054175166401,
+      "recall": 0.7458677685950413,
+      "f1-score": 0.7460561438708789,
+      "support": 968.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "matrix": [
+      [
+        85,
+        25,
+        11
+      ],
+      [
+        30,
+        463,
+        82
+      ],
+      [
+        15,
+        83,
+        174
+      ]
+    ]
+  }
+}
