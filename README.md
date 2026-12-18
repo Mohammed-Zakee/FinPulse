@@ -10,7 +10,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-<img src="docs/analyze.png" alt="FinPulse analyzing a headline with word-level highlights" width="90%" />
+<img src="docs/analyze.jpg" alt="FinPulse analyzing a headline with word-level highlights" width="90%" />
 
 </div>
 
@@ -50,8 +50,8 @@ Financial PhraseBank ──► ml/train.py ──► web/public/model.json ─�
 4. **Explain.** Because the model is linear, each n-gram's contribution is exactly `tfidf weight × (positive coef − negative coef)`, which drives the highlights and the "top drivers" list.
 
 <p align="center">
-  <img src="docs/batch.png" alt="Batch mode" width="49%" />
-  <img src="docs/model-card.png" alt="Model card" width="49%" />
+  <img src="docs/batch.jpg" alt="Batch mode" width="49%" />
+  <img src="docs/model-card.jpg" alt="Model card" width="49%" />
 </p>
 
 ## Run it locally
